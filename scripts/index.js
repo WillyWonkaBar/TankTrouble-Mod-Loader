@@ -355,6 +355,8 @@ const view = new CodeMirror.EditorView
 		extensions: 
 		[
 			CodeMirror.basicSetup,
+			CodeMirror.indentUnit.of("\t"),
+			CodeMirror.keymap.of([CodeMirror.indentWithTab]),
 			CodeMirror.javascript(),
 			readOnlyCompartment.of(CodeMirror.EditorState.readOnly.of(true)),
 			saveAction

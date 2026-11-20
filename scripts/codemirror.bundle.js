@@ -24,6 +24,8 @@ var CodeMirror = (() => {
     EditorState: () => EditorState,
     EditorView: () => EditorView,
     basicSetup: () => basicSetup,
+    indentUnit: () => indentUnit,
+    indentWithTab: () => indentWithTab,
     javascript: () => javascript,
     keymap: () => keymap
   });
@@ -19547,6 +19549,7 @@ var CodeMirror = (() => {
     { key: "Alt-A", mac: "Ctrl-A", run: toggleBlockComment },
     { key: "Ctrl-m", mac: "Shift-Alt-m", run: toggleTabFocusMode }
   ].concat(standardKeymap);
+  var indentWithTab = { key: "Tab", run: indentMore, shift: indentLess };
 
   // node_modules/@codemirror/search/dist/index.js
   var basicNormalize = typeof String.prototype.normalize == "function" ? (x) => x.normalize("NFKD") : (x) => x;
