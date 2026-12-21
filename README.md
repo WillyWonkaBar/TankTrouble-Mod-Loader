@@ -29,4 +29,6 @@ This extension Works on Chromium-based browsers and Firefox.
 - [X] Add basic code hook logic for the base functionality of the extension.
 - [X] Make the Loader actually function as a loader, and not have hardcoded mods.
 - [X] Add a UI to allow edit mods without needing to reload the extension
-
+- [ ] Mod Export and Import.
+- [ ] Show currently selected mod name in code editor.
+- [ ] Make mods not break subsequent mods if an error is within the mod.
